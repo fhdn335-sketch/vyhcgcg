@@ -1,0 +1,1159 @@
+{
+  "site": {
+    "title": "Black Panda Security",
+    "subtitle": "Professional Discord protection control center",
+    "introEnabled": true,
+    "theme": "dark-purple"
+  },
+  "users": [
+    {
+      "id": "user-demo",
+      "name": "Demo Admin",
+      "discordId": "111111",
+      "avatar": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=120&q=80",
+      "createdAt": "2026-07-25T22:54:26.158Z",
+      "lastSeen": "2026-07-25T22:54:26.160Z",
+      "servers": [
+        "server-001"
+      ]
+    },
+    {
+      "id": "user-1785020181228",
+      "name": "Test User",
+      "discordId": "discord-123",
+      "avatar": "avatar.png",
+      "createdAt": "2026-07-25T22:56:21.228Z",
+      "servers": [],
+      "lastSeen": "2026-07-26T22:14:14.179Z"
+    }
+  ],
+  "servers": [
+    {
+      "id": "server-001",
+      "name": "Alpha Server",
+      "icon": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=60&q=80",
+      "owner": "Demo Admin",
+      "botConnected": true,
+      "protectionEnabled": false,
+      "settings": {
+        "spam": {
+          "enabled": false,
+          "limit": 5,
+          "interval": 10,
+          "action": "timeout",
+          "deleteMessages": true
+        },
+        "mention": {
+          "enabled": false,
+          "maxMentions": 3,
+          "allowAdmin": true,
+          "action": "delete"
+        },
+        "links": {
+          "enabled": false,
+          "allowedLinks": [
+            "discord.com"
+          ],
+          "allowRoles": [
+            "Admin"
+          ],
+          "deleteLinks": true,
+          "action": "timeout"
+        },
+        "invites": {
+          "enabled": false,
+          "allowedServers": [
+            "123456"
+          ],
+          "deleteInvites": true,
+          "action": "ban"
+        },
+        "keywords": {
+          "enabled": false,
+          "list": [
+            "badword"
+          ],
+          "ignoreRoles": [
+            "Admin"
+          ],
+          "action": "delete"
+        },
+        "roomsCreate": {
+          "enabled": false,
+          "maxRooms": 3,
+          "interval": 30,
+          "action": "timeout"
+        },
+        "roomsDelete": {
+          "enabled": false,
+          "maxDeletes": 3,
+          "interval": 30,
+          "action": "ban"
+        },
+        "roles": {
+          "enabled": false,
+          "createRole": true,
+          "deleteRole": true,
+          "editRole": true,
+          "adminBypass": false
+        },
+        "serverSettings": {
+          "enabled": false,
+          "changeName": true,
+          "changeIcon": true,
+          "changeDescription": true,
+          "changeVerification": true,
+          "changeSecurity": true
+        },
+        "bots": {
+          "enabled": false,
+          "allowNewBots": false,
+          "allowedUsers": [
+            "owner"
+          ]
+        },
+        "webhooks": {
+          "enabled": false,
+          "createWebhook": true,
+          "deleteWebhook": true,
+          "editWebhook": true
+        },
+        "newAccounts": {
+          "enabled": false,
+          "minAge": 7,
+          "blockNew": false,
+          "autoRole": "Member"
+        },
+        "raid": {
+          "enabled": false,
+          "members": 10,
+          "interval": 20,
+          "action": "timeout"
+        },
+        "emergency": {
+          "enabled": false
+        }
+      },
+      "logs": [],
+      "backups": []
+    },
+    {
+      "id": "server-002",
+      "name": "Beta Server",
+      "icon": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=60&q=80",
+      "owner": "Demo Admin",
+      "botConnected": false,
+      "protectionEnabled": false,
+      "settings": {
+        "spam": {
+          "enabled": false,
+          "limit": 5,
+          "interval": 10,
+          "action": "timeout",
+          "deleteMessages": true
+        },
+        "mention": {
+          "enabled": false,
+          "maxMentions": 3,
+          "allowAdmin": true,
+          "action": "delete"
+        },
+        "links": {
+          "enabled": false,
+          "allowedLinks": [
+            "discord.com"
+          ],
+          "allowRoles": [
+            "Admin"
+          ],
+          "deleteLinks": true,
+          "action": "timeout"
+        },
+        "invites": {
+          "enabled": false,
+          "allowedServers": [
+            "123456"
+          ],
+          "deleteInvites": true,
+          "action": "ban"
+        },
+        "keywords": {
+          "enabled": false,
+          "list": [
+            "badword"
+          ],
+          "ignoreRoles": [
+            "Admin"
+          ],
+          "action": "delete"
+        },
+        "roomsCreate": {
+          "enabled": false,
+          "maxRooms": 3,
+          "interval": 30,
+          "action": "timeout"
+        },
+        "roomsDelete": {
+          "enabled": false,
+          "maxDeletes": 3,
+          "interval": 30,
+          "action": "ban"
+        },
+        "roles": {
+          "enabled": false,
+          "createRole": true,
+          "deleteRole": true,
+          "editRole": true,
+          "adminBypass": false
+        },
+        "serverSettings": {
+          "enabled": false,
+          "changeName": true,
+          "changeIcon": true,
+          "changeDescription": true,
+          "changeVerification": true,
+          "changeSecurity": true
+        },
+        "bots": {
+          "enabled": false,
+          "allowNewBots": false,
+          "allowedUsers": [
+            "owner"
+          ]
+        },
+        "webhooks": {
+          "enabled": false,
+          "createWebhook": true,
+          "deleteWebhook": true,
+          "editWebhook": true
+        },
+        "newAccounts": {
+          "enabled": false,
+          "minAge": 7,
+          "blockNew": false,
+          "autoRole": "Member"
+        },
+        "raid": {
+          "enabled": false,
+          "members": 10,
+          "interval": 20,
+          "action": "timeout"
+        },
+        "emergency": {
+          "enabled": false
+        }
+      },
+      "logs": [],
+      "backups": []
+    }
+  ],
+  "selectedServerId": "server-001",
+  "access": {
+    "admin": {
+      "step1": "fqas",
+      "step2": "saqf",
+      "step3": "911515"
+    },
+    "userCode": "Zasq"
+  },
+  "logs": [
+    {
+      "id": "log-1785104054235",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T22:14:14.235Z"
+    },
+    {
+      "id": "log-1785104054222",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T22:14:14.222Z"
+    },
+    {
+      "id": "log-1785104054198",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T22:14:14.198Z"
+    },
+    {
+      "id": "log-1785104054179",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T22:14:14.179Z"
+    },
+    {
+      "id": "log-1785104008464",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T22:13:28.464Z"
+    },
+    {
+      "id": "log-1785104008427",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T22:13:28.427Z"
+    },
+    {
+      "id": "log-1785104008399",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T22:13:28.399Z"
+    },
+    {
+      "id": "log-1785104008380",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T22:13:28.380Z"
+    },
+    {
+      "id": "log-1785103867922",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-26T22:11:07.922Z"
+    },
+    {
+      "id": "log-1785103636982",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T22:07:16.982Z"
+    },
+    {
+      "id": "log-1785103634828",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T22:07:14.828Z"
+    },
+    {
+      "id": "log-1785103625280",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T22:07:05.280Z"
+    },
+    {
+      "id": "log-1785103601750",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T22:06:41.750Z"
+    },
+    {
+      "id": "log-1785103600470",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T22:06:40.470Z"
+    },
+    {
+      "id": "log-1785103362297",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T22:02:42.297Z"
+    },
+    {
+      "id": "log-1785103362265",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T22:02:42.265Z"
+    },
+    {
+      "id": "log-1785103362226",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T22:02:42.226Z"
+    },
+    {
+      "id": "log-1785103053234",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T21:57:33.234Z"
+    },
+    {
+      "id": "log-1785103053188",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:57:33.188Z"
+    },
+    {
+      "id": "log-1785103053137",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T21:57:33.137Z"
+    },
+    {
+      "id": "log-1785102658753",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T21:50:58.753Z"
+    },
+    {
+      "id": "log-1785102658720",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:50:58.720Z"
+    },
+    {
+      "id": "log-1785102658679",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T21:50:58.679Z"
+    },
+    {
+      "id": "log-1785102378058",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T21:46:18.058Z"
+    },
+    {
+      "id": "log-1785102341083",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:41.083Z"
+    },
+    {
+      "id": "log-1785102340860",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:40.860Z"
+    },
+    {
+      "id": "log-1785102338764",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:38.764Z"
+    },
+    {
+      "id": "log-1785102338524",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:38.525Z"
+    },
+    {
+      "id": "log-1785102337460",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:37.460Z"
+    },
+    {
+      "id": "log-1785102337132",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:37.132Z"
+    },
+    {
+      "id": "log-1785102336876",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:36.877Z"
+    },
+    {
+      "id": "log-1785102336475",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:36.475Z"
+    },
+    {
+      "id": "log-1785102334438",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:45:34.450Z"
+    },
+    {
+      "id": "log-1785102266647",
+      "actor": "Ali",
+      "action": "Trial request",
+      "result": "Request submitted",
+      "time": "2026-07-26T21:44:26.647Z"
+    },
+    {
+      "id": "log-1785102266617",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:44:26.617Z"
+    },
+    {
+      "id": "log-1785102266595",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T21:44:26.595Z"
+    },
+    {
+      "id": "log-1785102140435",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:42:20.435Z"
+    },
+    {
+      "id": "log-1785102140414",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T21:42:20.414Z"
+    },
+    {
+      "id": "log-1785102099154",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T21:41:39.154Z"
+    },
+    {
+      "id": "log-1785102099099",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-26T21:41:39.099Z"
+    },
+    {
+      "id": "log-1785025774498",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:29:34.499Z"
+    },
+    {
+      "id": "log-1785025707959",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T00:28:27.959Z"
+    },
+    {
+      "id": "log-1785025699533",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T00:28:19.533Z"
+    },
+    {
+      "id": "log-1785025688677",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T00:28:08.677Z"
+    },
+    {
+      "id": "log-1785025670901",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:27:50.901Z"
+    },
+    {
+      "id": "log-1785025582789",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:26:22.789Z"
+    },
+    {
+      "id": "log-1785025581939",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:26:21.939Z"
+    },
+    {
+      "id": "log-1785025571783",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:26:11.783Z"
+    },
+    {
+      "id": "log-1785025571556",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:26:11.556Z"
+    },
+    {
+      "id": "log-1785025571091",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:26:11.091Z"
+    },
+    {
+      "id": "log-1785025570903",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:26:10.903Z"
+    },
+    {
+      "id": "log-1785025563769",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:26:03.769Z"
+    },
+    {
+      "id": "log-1785025508730",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:25:08.730Z"
+    },
+    {
+      "id": "log-1785025466487",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:24:26.487Z"
+    },
+    {
+      "id": "log-1785025447537",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T00:24:07.537Z"
+    },
+    {
+      "id": "log-1785025408926",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:23:28.926Z"
+    },
+    {
+      "id": "log-1785025346910",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:22:26.910Z"
+    },
+    {
+      "id": "log-1785024882532",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:14:42.532Z"
+    },
+    {
+      "id": "log-1785024876449",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:14:36.449Z"
+    },
+    {
+      "id": "log-1785024871603",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T00:14:31.603Z"
+    },
+    {
+      "id": "log-1785024823101",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:13:43.101Z"
+    },
+    {
+      "id": "log-1785024780101",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:13:00.101Z"
+    },
+    {
+      "id": "log-1785024766616",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-26T00:12:46.616Z"
+    },
+    {
+      "id": "log-1785024739562",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-26T00:12:19.562Z"
+    },
+    {
+      "id": "log-1785024697275",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:11:37.275Z"
+    },
+    {
+      "id": "log-1785024225986",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-26T00:03:45.986Z"
+    },
+    {
+      "id": "log-1785023846995",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:57:26.995Z"
+    },
+    {
+      "id": "log-1785023807081",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:56:47.081Z"
+    },
+    {
+      "id": "log-1785023315368",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:48:35.368Z"
+    },
+    {
+      "id": "log-1785023311230",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:48:31.230Z"
+    },
+    {
+      "id": "log-1785023311216",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:48:31.216Z"
+    },
+    {
+      "id": "log-1785023284103",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-25T23:48:04.103Z"
+    },
+    {
+      "id": "log-1785023281744",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-25T23:48:01.745Z"
+    },
+    {
+      "id": "log-1785023275792",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:47:55.792Z"
+    },
+    {
+      "id": "log-1785023269308",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:47:49.308Z"
+    },
+    {
+      "id": "log-1785023082371",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-25T23:44:42.371Z"
+    },
+    {
+      "id": "log-1785023061320",
+      "actor": "Admin",
+      "action": "Settings saved",
+      "result": "Applied to Alpha Server",
+      "time": "2026-07-25T23:44:21.320Z"
+    },
+    {
+      "id": "log-1785023040248",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:44:00.248Z"
+    },
+    {
+      "id": "log-1785023039952",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:43:59.952Z"
+    },
+    {
+      "id": "log-1785023039943",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:43:59.943Z"
+    },
+    {
+      "id": "log-1785023039930",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:43:59.930Z"
+    },
+    {
+      "id": "log-1785023039684",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:43:59.891Z"
+    },
+    {
+      "id": "log-1785021687369",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:21:27.369Z"
+    },
+    {
+      "id": "log-1785021660841",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:21:01.152Z"
+    },
+    {
+      "id": "log-1785020677539",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:04:37.539Z"
+    },
+    {
+      "id": "log-1785020662909",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Allowed",
+      "time": "2026-07-25T23:04:22.909Z"
+    },
+    {
+      "id": "log-1785020619376",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:39.376Z"
+    },
+    {
+      "id": "log-1785020619362",
+      "actor": "Admin",
+      "action": "Admin verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:39.362Z"
+    },
+    {
+      "id": "log-1785020607591",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:27.591Z"
+    },
+    {
+      "id": "log-1785020607568",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:27.568Z"
+    },
+    {
+      "id": "log-1785020606120",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:26.120Z"
+    },
+    {
+      "id": "log-1785020606096",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:26.096Z"
+    },
+    {
+      "id": "log-1785020605728",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:25.728Z"
+    },
+    {
+      "id": "log-1785020605440",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:25.440Z"
+    },
+    {
+      "id": "log-1785020605176",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:25.176Z"
+    },
+    {
+      "id": "log-1785020605088",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:25.088Z"
+    },
+    {
+      "id": "log-1785020604913",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:24.913Z"
+    },
+    {
+      "id": "log-1785020603514",
+      "actor": "User",
+      "action": "User verification",
+      "result": "Rejected",
+      "time": "2026-07-25T23:03:23.514Z"
+    },
+    {
+      "id": "log-1785020514472",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-25T23:01:54.472Z"
+    },
+    {
+      "id": "log-1785020181228",
+      "actor": "Test User",
+      "action": "Discord login",
+      "result": "Account synced",
+      "time": "2026-07-25T22:56:21.228Z"
+    }
+  ],
+  "backups": [],
+  "bot": {
+    "status": "offline",
+    "uptime": "0m",
+    "lastSync": "Never",
+    "lastEvent": "Booted"
+  },
+  "stats": {
+    "servers": 2,
+    "users": 2,
+    "protections": 14,
+    "events": 100
+  },
+  "receipts": [
+    {
+      "id": "receipt-1785104054235",
+      "code": "RCP-DTJ3DV",
+      "actor": "Ali",
+      "reason": "طلب تجربة",
+      "createdAt": "2026-07-26T22:14:14.235Z"
+    },
+    {
+      "id": "receipt-1785104054221",
+      "code": "RCP-EAZMJP",
+      "actor": "Ali",
+      "reason": "طلب تجربة",
+      "createdAt": "2026-07-26T22:14:14.221Z"
+    },
+    {
+      "id": "receipt-1785104054199",
+      "code": "RCP-MI4LRZ",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T22:14:14.199Z"
+    },
+    {
+      "id": "receipt-1785104008464",
+      "code": "RCP-TVHIDR",
+      "actor": "Ali",
+      "reason": "طلب تجربة",
+      "createdAt": "2026-07-26T22:13:28.464Z"
+    },
+    {
+      "id": "receipt-1785104008426",
+      "code": "RCP-GNH48P",
+      "actor": "Ali",
+      "reason": "طلب تجربة",
+      "createdAt": "2026-07-26T22:13:28.426Z"
+    },
+    {
+      "id": "receipt-1785104008399",
+      "code": "RCP-74O16L",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T22:13:28.399Z"
+    },
+    {
+      "id": "receipt-1785103362297",
+      "code": "RCP-6R7O8W",
+      "actor": "Ali",
+      "reason": "طلب تجربة",
+      "createdAt": "2026-07-26T22:02:42.297Z"
+    },
+    {
+      "id": "receipt-1785103362265",
+      "code": "RCP-Q85ERA",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T22:02:42.265Z"
+    },
+    {
+      "id": "receipt-1785103053234",
+      "code": "RCP-K2U2FS",
+      "actor": "Ali",
+      "reason": "طلب تجربة",
+      "createdAt": "2026-07-26T21:57:33.234Z"
+    },
+    {
+      "id": "receipt-1785103053188",
+      "code": "RCP-Z8Q8BO",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T21:57:33.188Z"
+    },
+    {
+      "id": "receipt-1785102658720",
+      "code": "RCP-QFC8VW",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T21:50:58.720Z"
+    },
+    {
+      "id": "receipt-1785102266617",
+      "code": "RCP-4KPWNE",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T21:44:26.617Z"
+    },
+    {
+      "id": "receipt-1785102140435",
+      "code": "RCP-A1JX8G",
+      "actor": "User",
+      "reason": "رمز دخول خاطئ",
+      "createdAt": "2026-07-26T21:42:20.435Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "request-1785104054235",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T22:14:14.235Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785104054221",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T22:14:14.221Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785104008464",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T22:13:28.464Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785104008426",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T22:13:28.426Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785103362297",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T22:02:42.297Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785103053234",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T21:57:33.234Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785102658753",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T21:50:58.753Z",
+      "status": "قيد المراجعة"
+    },
+    {
+      "id": "request-1785102266647",
+      "name": "Ali",
+      "email": "ali@example.com",
+      "note": "Need trial",
+      "createdAt": "2026-07-26T21:44:26.647Z",
+      "status": "قيد المراجعة"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-1785104054235",
+      "title": "طلب تجربة جديد",
+      "detail": "Ali أرسل طلب تجربة",
+      "createdAt": "2026-07-26T22:14:14.235Z"
+    },
+    {
+      "id": "alert-1785104054222",
+      "title": "طلب تجربة جديد",
+      "detail": "Ali أرسل طلب تجربة",
+      "createdAt": "2026-07-26T22:14:14.222Z"
+    },
+    {
+      "id": "alert-1785104008464",
+      "title": "طلب تجربة جديد",
+      "detail": "Ali أرسل طلب تجربة",
+      "createdAt": "2026-07-26T22:13:28.464Z"
+    },
+    {
+      "id": "alert-1785104008426",
+      "title": "طلب تجربة جديد",
+      "detail": "Ali أرسل طلب تجربة",
+      "createdAt": "2026-07-26T22:13:28.426Z"
+    }
+  ]
+}

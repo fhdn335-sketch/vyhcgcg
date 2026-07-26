@@ -1,0 +1,13 @@
+{
+  "name": "black-panda-security",
+  "version": "1.0.0",
+  "description": "Professional Discord security dashboard and bot control panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

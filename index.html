@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Panda Security</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="introOverlay" class="intro-overlay">
+      <div class="intro-card">
+        <div class="logo-mark">🐼</div>
+        <h1>أهلاً بك في Black Panda Security</h1>
+        <p>أفضل نظام حماية احترافي لسيرفرات Discord</p>
+        <button id="enterBtn">دخول إلى لوحة التحكم</button>
+        <button id="skipIntroBtn" class="ghost">تخطي المقدمة</button>
+      </div>
+    </div>
+
+    <div id="loginPage" class="login-page hidden">
+      <div class="login-card">
+        <h2>تسجيل الدخول</h2>
+        <p>استخدم حساب Discord للوصول إلى لوحة التحكم.</p>
+        <button id="discordAuthBtn" class="primary-btn">تسجيل الدخول عبر Discord</button>
+        <button id="backToHomeBtn" class="ghost">العودة</button>
+      </div>
+    </div>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-icon">🐼</div>
+          <div>
+            <h2>Black Panda Security</h2>
+            <p>لوحة إدارة احترافية</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="discordLoginBtn" class="primary-btn">تسجيل الدخول Discord</button>
+          <div id="userBadge" class="user-badge">غير مسجل</div>
+          <button id="adminIconBtn" class="icon-btn" title="الإدارة العليا">🦆</button>
+          <button id="userIconBtn" class="icon-btn" title="لوحة المستخدم">🦁</button>
+        </div>
+      </header>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+    <div id="finishOverlay" class="finish-overlay hidden">
+      <div class="finish-card">
+        <h2>تم إنهاء الجلسة</h2>
+        <p>شكراً لاستخدامك Black Panda Security. يمكنك البدء من جديد في أي وقت.</p>
+        <button id="restartSessionBtn" class="primary-btn">ابدأ من جديد</button>
+      </div>
+    </div>
+            <button class="nav-btn" data-view="requests">الطلبات</button>
+            <button class="nav-btn" data-view="users">المستخدمون</button>
+            <button class="nav-btn" data-view="servers">السيرفرات</button>
+            <button class="nav-btn" data-view="reports">التقارير</button>
+            <button class="nav-btn" data-view="alerts">التنبيهات</button>
+            <button class="nav-btn" data-view="activity">النشاط</button>
+            <button class="nav-btn" data-view="support">الدعم</button>
+            <button class="nav-btn" data-view="passwords">كلمات المرور</button>
+          </nav>
+          <nav id="userNav" class="hidden-nav">
+            <button class="nav-btn" data-view="userPanelView">لوحة المستخدم</button>
+            <button class="nav-btn" data-view="myServers">سيرفراتي</button>
+            <button class="nav-btn" data-view="protection">الحماية</button>
+            <button class="nav-btn" data-view="alerts">التنبيهات</button>
+            <button class="nav-btn" data-view="activity">النشاط</button>
+            <button class="nav-btn" data-view="support">الدعم</button>
+          </nav>
+          <div class="server-panel">
+            <h3>السيرفرات</h3>
+            <select id="serverSelect"></select>
+            <div id="serverStatus" class="server-status"></div>
+          </div>
+        </aside>
+
+        <section class="content-panel">
+          <div id="adminPanelView" class="view">
+            <div class="hero-card led-hero">
+              <div>
+                <p class="eyebrow">لوحة الإدارة العليا</p>
+                <h3>مرحباً بكم في مركز التحكم الكامل</h3>
+                <p>إدارة المستخدمين، السيرفرات، السجلات، والتشغيل العام للنظام.</p>
+              </div>
+              <button class="primary-btn led-button">إدارة شاملة</button>
+              <button id="finishSessionBtn" class="ghost">إنهاء المهمة</button>
+            </div>
+            <div class="stats-grid">
+              <div class="card"><h4>حالة الموقع</h4><p>مفتوح</p></div>
+              <div class="card"><h4>البوت</h4><p>متصل</p></div>
+              <div class="card"><h4>السيرفرات</h4><p>2</p></div>
+              <div class="card"><h4>الرموز</h4><p>نشط</p></div>
+            </div>
+            <div class="card-grid">
+              <div class="card"><h4>المستخدمون</h4><ul><li>Demo Admin</li><li>BlackPandaUser</li></ul></div>
+              <div class="card"><h4>السيرفرات</h4><ul><li>Alpha Server</li><li>Beta Server</li></ul></div>
+            </div>
+            <div class="card" style="margin-top: 16px;">
+              <h4>الطلبات الجديدة</h4>
+              <div id="adminRequestList" class="card-grid"></div>
+            </div>
+            <div class="card" style="margin-top: 16px;">
+              <div class="section-head">
+                <h4>الإيصالات</h4>
+                <button class="ghost" data-copy-receipt="copy-all-admin">نسخ الكل</button>
+              </div>
+              <div id="adminReceiptList" class="card-grid"></div>
+            </div>
+          </div>
+
+          <div id="usersView" class="view">
+            <div class="section-head"><h3>إدارة المستخدمين</h3><button class="primary-btn">إضافة مستخدم</button></div>
+            <div class="card-grid">
+              <div class="card"><h4>Demo Admin</h4><p>أدوار: Admin</p></div>
+              <div class="card"><h4>BlackPandaUser</h4><p>أدوار: User</p></div>
+            </div>
+          </div>
+
+          <div id="serversView" class="view">
+            <div class="section-head"><h3>إدارة السيرفرات</h3><button class="primary-btn">تحديث</button></div>
+            <div class="card-grid">
+              <div class="card"><h4>Alpha Server</h4><p>Bot: Connected</p></div>
+              <div class="card"><h4>Beta Server</h4><p>Bot: Offline</p></div>
+            </div>
+          </div>
+
+          <div id="reportsView" class="view">
+            <div class="section-head"><h3>التقارير</h3><button class="primary-btn">تصدير</button></div>
+            <div class="card"><h4>أحدث التقارير</h4><p>حماية السبام: 12</p><p>الحوادث: 2</p></div>
+          </div>
+
+          <div id="requestsView" class="view">
+            <div class="section-head"><h3>الطلبات</h3><button class="primary-btn">تحديث</button></div>
+            <div class="card-grid">
+              <div class="card"><h4>طلب حماية جديد</h4><p>المستخدم: Demo User</p><p>الحالة: قيد المراجعة</p></div>
+              <div class="card"><h4>طلب ترقية البوت</h4><p>السيرفر: Alpha Server</p><p>الحالة: موافق عليه</p></div>
+              <div class="card"><h4>طلب مراجعة السجل</h4><p>السبب: رسائل مشبوهة</p><p>الحالة: تم الرد</p></div>
+            </div>
+          </div>
+
+          <div id="userPanelView" class="view">
+            <div class="hero-card led-hero">
+              <div>
+                <p class="eyebrow">لوحة المستخدم</p>
+                <h3>مرحباً بك في لوحة التحكم الشخصية</h3>
+                <p>إدارة السيرفرات الخاصة بك، إعدادات الحماية، واللوغ.</p>
+              </div>
+              <button class="primary-btn led-button">إدارة السيرفرات</button>
+            </div>
+            <div class="card-grid">
+              <div class="card"><h4>سيرفراتك</h4><p>Alpha Server</p><p>Beta Server</p></div>
+              <div class="card"><h4>الحمايات المفعلة</h4><p>Spam</p><p>Links</p></div>
+            </div>
+            <div class="card led-card" style="margin-top: 16px;">
+              <h4>طلب تجربة</h4>
+              <p>يمكنك إرسال طلب تجربة للحصول على نظرة أولى على خدمات الحماية المتقدمة.</p>
+              <div class="settings-grid">
+                <label>الاسم<input id="trialName" type="text" /></label>
+                <label>البريد<input id="trialEmail" type="email" /></label>
+              </div>
+              <label style="margin-top: 10px;">ملاحظات<textarea id="trialNote" rows="3"></textarea></label>
+              <div class="modal-actions">
+                <button id="trialRequestBtn" class="primary-btn">إرسال الطلب</button>
+              </div>
+              <div id="trialMessage" class="status-message"></div>
+            </div>
+            <div class="card led-card" style="margin-top: 16px;">
+              <div class="section-head">
+                <h4>الإيصالات</h4>
+                <button id="copyAllReceiptsBtn" class="ghost">نسخ الكل</button>
+              </div>
+              <div id="receiptBox"></div>
+              <div id="receiptList" class="card-grid" style="margin-top: 12px;"></div>
+            </div>
+            <div class="card led-card" style="margin-top: 16px;">
+              <h4>الطلبات السابقة</h4>
+              <div id="requestList" class="card-grid"></div>
+            </div>
+          </div>
+
+          <div id="myServersView" class="view">
+            <div class="section-head"><h3>سيرفراتي</h3><button class="primary-btn">إضافة سيرفر</button></div>
+            <div class="card"><h4>Alpha Server</h4><p>الحماية: مفعلة</p></div>
+          </div>
+
+          <div id="myProtectionsView" class="view">
+            <div class="section-head"><h3>حماياتي</h3><button class="primary-btn">تحديث</button></div>
+            <div class="card"><h4>حماية السبام</h4><p>مفعلة</p></div>
+          </div>
+
+          <div id="supportView" class="view">
+            <div class="section-head"><h3>الدعم</h3><button class="primary-btn">فتح تذكرة</button></div>
+            <div class="card"><h4>هل تحتاج مساعدة؟</h4><p>يمكنك فتح تذكرة مباشرة أو التواصل مع الإدارة.</p></div>
+          </div>
+
+          <div id="homeView" class="view active">
+            <div class="hero-card">
+              <div>
+                <p class="eyebrow">نظام التحكم المركزي</p>
+                <h3>مرحباً بك في قلب الحماية</h3>
+                <p>إدارة السيرفرات، الحمايات، السجلات، والنسخ الاحتياطية من مكان واحد.</p>
+              </div>
+              <button id="saveTopBtn" class="primary-btn">حفظ</button>
+            </div>
+            <div class="stats-grid" id="statsGrid"></div>
+            <div class="card led-card" style="margin-bottom: 16px;">
+              <div class="section-head">
+                <h4>التنبيهات المشتركة</h4>
+                <span class="led-pill">Live</span>
+              </div>
+              <div id="sharedAlerts" class="card-grid"></div>
+            </div>
+            <div class="card-grid">
+              <div class="card led-card">
+                <h4>آخر الأحداث</h4>
+                <ul id="eventList"></ul>
+              </div>
+              <div class="card led-card">
+                <h4>آخر التحديثات</h4>
+                <ul>
+                  <li>تم ربط البوت بنجاح مع لوحة التحكم.</li>
+                  <li>تم تفعيل نظام الحماية السريع.</li>
+                  <li>تم تسجيل النسخ الاحتياطية التلقائية.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div id="protectionView" class="view">
+            <div class="section-head">
+              <h3>أنظمة الحماية</h3>
+              <button id="saveProtectionBtn" class="primary-btn">حفظ</button>
+            </div>
+            <div class="card hero-card">
+              <div>
+                <p class="eyebrow">الحماية المتقدمة</p>
+                <h3>تفعيل الدفاع الذكي على السيرفر</h3>
+              </div>
+              <button class="primary-btn">تشغيل الدفاع</button>
+            </div>
+            <div id="protectionCards" class="protection-stack"></div>
+          </div>
+
+          <div id="logsView" class="view">
+            <div class="section-head">
+              <h3>سجل الأحداث</h3>
+              <button class="primary-btn">تصدير</button>
+            </div>
+            <div id="logsList" class="list-card"></div>
+          </div>
+
+          <div id="backupsView" class="view">
+            <div class="section-head">
+              <h3>النسخ الاحتياطية</h3>
+              <button class="primary-btn">إنشاء نسخة</button>
+            </div>
+            <div id="backupsList" class="list-card"></div>
+          </div>
+
+          <div id="alertsView" class="view">
+            <div class="section-head">
+              <h3>التنبيهات</h3>
+              <button class="primary-btn">تحديث</button>
+            </div>
+            <div class="card-grid">
+              <div class="card"><h4>تنبيه أمني</h4><p>تم اكتشاف محاولة دخول مشبوهة</p></div>
+              <div class="card"><h4>تنبيه سيرفر</h4><p>تمت إعادة تشغيل الحماية على Alpha Server</p></div>
+              <div class="card"><h4>تنبيه مستخدم</h4><p>طلب جديد بحاجة إلى مراجعة</p></div>
+            </div>
+          </div>
+
+          <div id="activityView" class="view">
+            <div class="section-head">
+              <h3>النشاط</h3>
+              <button class="primary-btn">إظهار الكل</button>
+            </div>
+            <div class="card-grid">
+              <div class="card"><h4>تسجيل دخول</h4><p>Admin دخل إلى لوحة الإدارة</p></div>
+              <div class="card"><h4>تعديل حماية</h4><p>تم تحديث نظام الحماية على Alpha Server</p></div>
+              <div class="card"><h4>تغيير إعدادات</h4><p>تم تحديث كلمات المرور بنجاح</p></div>
+            </div>
+            <div class="card"><h4>سجل مباشر</h4><ul><li>12:30 — تم تشغيل حماية السبام</li><li>12:35 — تم حظر رابط مشبوه</li><li>12:40 — تم إرسال تنبيه إلى الإدارة</li></ul></div>
+          </div>
+
+          <div id="passwordsView" class="view">
+            <div class="section-head">
+              <h3>كلمات المرور</h3>
+              <button id="saveSettingsBtn" class="primary-btn">حفظ</button>
+            </div>
+            <div class="settings-grid">
+              <label>رمز الدخول للمستخدم
+                <input id="userCode" type="text" />
+              </label>
+              <label>كلمة المرور الأولى
+                <input id="adminOne" type="text" />
+              </label>
+              <label>كلمة المرور الثانية
+                <input id="adminTwo" type="text" />
+              </label>
+              <label>رمز التحقق
+                <input id="adminThree" type="text" />
+              </label>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="adminModal" class="modal hidden">
+      <div class="modal-card">
+        <h3>التحقق من الإدارة العليا</h3>
+        <label>كلمة المرور الأولى
+          <input id="adminStep1" type="password" />
+        </label>
+        <label>كلمة المرور الثانية
+          <input id="adminStep2" type="password" />
+        </label>
+        <label>رمز التحقق
+          <input id="adminStep3" type="password" />
+        </label>
+        <div id="adminMessage" class="status-message"></div>
+        <div class="modal-actions">
+          <button id="confirmAdminBtn" class="primary-btn">تأكيد</button>
+          <button class="ghost" data-close="adminModal">إغلاق</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="userModal" class="modal hidden">
+      <div class="modal-card">
+        <h3>لوحة المستخدم</h3>
+        <label>رمز الدخول
+          <input id="userCodeInput" type="password" />
+        </label>
+        <div id="userMessage" class="status-message"></div>
+        <div class="modal-actions">
+          <button id="confirmUserBtn" class="primary-btn">فتح اللوحة</button>
+          <button class="ghost" data-close="userModal">إغلاق</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
